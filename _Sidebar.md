@@ -1,3 +1,7 @@
 ## Documentation
 
-[Reference](reference)
+<details>
+<summary>Reference</summary>
+<br>
+- [Safe Table](reference)
+</details>

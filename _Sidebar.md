@@ -1,4 +1,4 @@
 ## Documentation
-- [Homepage](modding-documentation)
+- [Homepage](home)
 - [Reference](reference)
   - [Safe Table](reference#safe-table)
